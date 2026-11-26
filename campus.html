@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus &amp; Vie estudiantine — Université de Kinshasa</title>
+  <link rel="stylesheet" href="bootstrap/bootstrap/css/bootstrap.min.css" />
+ <link rel="stylesheet" href="bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="bg-unikin-blue text-white">
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+          <img
+            src="assets/images/UNIKIN.png"
+            alt="Logo Université de Kinshasa"
+            class="navbar-logo"
+          />
+          <span class="brand-title">UNIVERSITÉ DE KINSHASA</span>
+        </a>
+
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuUnikin"
+          aria-controls="menuUnikin"
+          aria-expanded="false"
+          aria-label="Afficher la navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuUnikin">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="presentation.html">Présentation</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="facultes.html">Facultés</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active fw-semibold" href="campus.html">Campus</a>
+            </li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <a class="btn btn-unikin-gold rounded-pill px-4 py-2 fw-semibold" href="contact.html">
+                Contactez-nous
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="container py-5">
+      <span class="text-uppercase letter-spacing-2 small fw-semibold text-unikin-gold d-block mb-2">
+        Mont Amba • Espaces &amp; Quotidien étudiant
+      </span>
+      <h1 class="display-4 fw-bold mb-3">Campus et vie estudiantine</h1>
+      <p class="lead text-white-75 mb-4" style="max-width: 760px;">
+        Découvrez le cadre de vie sur la colline inspirée : bibliothèques, laboratoires scientifiques et médicaux, entraide entre étudiants, clubs, débats et activités sportives.
+      </p>
+      <div class="d-flex flex-wrap gap-2">
+        <span class="badge rounded-pill bg-white text-unikin-blue px-3 py-2 fw-semibold">
+          <i class="bi bi-book-half me-1 text-unikin-gold"></i> Documentation &amp; Laboratoires
+        </span>
+        <span class="badge rounded-pill bg-white text-unikin-blue px-3 py-2 fw-semibold">
+          <i class="bi bi-people-fill me-1 text-unikin-gold"></i> Vie associative &amp; entraide
+        </span>
+        <span class="badge rounded-pill bg-white text-unikin-blue px-3 py-2 fw-semibold">
+          <i class="bi bi-trophy-fill me-1 text-unikin-gold"></i> Culture &amp; Sport
+        </span>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="py-5 bg-white border-bottom">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 section-header">
+          <span class="text-uppercase small fw-bold text-unikin-blue">Cadre académique &amp; pratique</span>
+          <h2 class="fw-bold mt-1">Les grands espaces du campus</h2>
+          <p class="text-muted">
+            L'expérience universitaire associe les cours théoriques aux espaces de lecture, d'expérimentation informatique et de pratique scientifique.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+              <div class="faculte-media">
+                <img
+                  src="assets/images/biblio.jpg"
+                  alt="Bibliothèque universitaire et espaces de lecture à l'UNIKIN"
+                  class="faculte-img"
+                />
+                <span class="faculte-num">01</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <span class="faculte-tag mb-2">Documentation</span>
+                <h3 class="h5 fw-bold text-unikin-blue mb-2">Bibliothèques &amp; Espaces de lecture</h3>
+                <p class="text-muted small mb-0">
+                  Lieux calmes propices à la consultation d'ouvrages spécialisés, à la préparation des exposés, aux travaux de recherche et aux révisions d'examens.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+              <div class="faculte-media">
+                <img
+                  src="assets/images/lab-info.jpg"
+                  alt="Salle et laboratoire informatique sur le campus de l'UNIKIN"
+                  class="faculte-img"
+                />
+                <span class="faculte-num">02</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <span class="faculte-tag mb-2">Numérique &amp; Calcul</span>
+                <h3 class="h5 fw-bold text-unikin-blue mb-2">Laboratoires informatiques</h3>
+                <p class="text-muted small mb-0">
+                  Espaces dédiés aux travaux pratiques d'algorithmique, de programmation, de statistiques, de modélisation et d'initiation aux outils numériques.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+              <div class="faculte-media">
+                <img
+                  src="assets/images/lab-med.jpg"
+                  alt="Laboratoire médical et scientifique à l'UNIKIN"
+                  class="faculte-img"
+                />
+                <span class="faculte-num">03</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <span class="faculte-tag mb-2">Sciences &amp; Santé</span>
+                <h3 class="h5 fw-bold text-unikin-blue mb-2">Laboratoires scientifiques &amp; médicaux</h3>
+                <p class="text-muted small mb-0">
+                  Cadre d'observation, d'analyse et de manipulation pratique permettant de relier les notions théoriques aux réalités expérimentales et cliniques.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-5 bg-light-unikin border-bottom">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <img
+              src="assets/images/etudiant.jpg"
+              alt="Étudiants réunis sur le campus de l'Université de Kinshasa"
+              class="img-fluid rounded-4 shadow about-img"
+            />
+          </div>
+          <div class="col-lg-6">
+            <span class="text-uppercase small fw-bold text-unikin-blue">Communauté étudiante</span>
+            <h2 class="fw-bold text-unikin-blue mb-3">
+              Une vie estudiantine marquée par l'entraide et l'initiative
+            </h2>
+            <p class="text-muted mb-3">
+              Le campus de l'UNIKIN est aussi un lieu de rencontre entre étudiants venus d'horizons variés. Les groupes d'étude, le partage de notes, les séances de tutorat entre promotions et les projets collectifs aident chacun à progresser.
+            </p>
+            <p class="text-muted mb-4">
+              Associations facultaires, cercles de réflexion, initiatives numériques et ateliers d'expression permettent de développer l'esprit d'équipe et le sens des responsabilités.
+            </p>
+
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="p-3 bg-white rounded-3 shadow-sm h-100">
+                  <div class="fw-bold text-unikin-blue mb-1">
+                    <i class="bi bi-people text-unikin-gold me-1"></i> Groupes &amp; Entraide
+                  </div>
+                  <p class="small text-muted mb-0">
+                    Révisions collectives, échanges méthodologiques et soutien entre étudiants.
+                  </p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="p-3 bg-white rounded-3 shadow-sm h-100">
+                  <div class="fw-bold text-unikin-blue mb-1">
+                    <i class="bi bi-lightbulb text-unikin-gold me-1"></i> Clubs &amp; Projets
+                  </div>
+                  <p class="small text-muted mb-0">
+                    Cercles académiques, projets étudiants, débats et activités culturelles.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-5 bg-white">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-6">
+            <div class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+              <div class="faculte-media" style="height: 245px;">
+                <img
+                  src="assets/images/sport.jpg"
+                  alt="Activités sportives et vie étudiante sur le campus"
+                  class="faculte-img"
+                />
+                <span class="faculte-num">SPORT &amp; LOISIRS</span>
+              </div>
+              <div class="card-body p-4">
+                <h3 class="h5 fw-bold text-unikin-blue mb-2">Activités sportives et détente</h3>
+                <p class="text-muted small mb-0">
+                  Le sport occupe une place importante dans l'équilibre des étudiants : rencontres amicales, tournois interfacultaires et moments de respiration face au rythme des cours et des sessions d'examens.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+              <div class="faculte-media" style="height: 245px;">
+                <img
+                  src="assets/images/conference.jpg"
+                  alt="Conférences, débats et rencontres académiques sur le campus"
+                  class="faculte-img"
+                />
+                <span class="faculte-num">CULTURE &amp; DÉBATS</span>
+              </div>
+              <div class="card-body p-4">
+                <h3 class="h5 fw-bold text-unikin-blue mb-2">Conférences, séminaires et vie culturelle</h3>
+                <p class="text-muted small mb-0">
+                  Les conférences, journées scientifiques, tables rondes et événements culturels enrichissent le parcours académique en ouvrant les étudiants sur les grands enjeux contemporains.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mt-5 pt-4 border-top">
+          <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-2">
+            <div>
+              <span class="text-uppercase small fw-bold text-unikin-blue">Repère du campus</span>
+              <h2 class="h4 fw-bold text-unikin-blue mb-1">Carte synthétique des facultés de l'UNIKIN</h2>
+              <p class="text-muted small mb-0">
+                Vue d'ensemble des treize facultés réparties autour des grands pôles d'étude et de recherche du campus.
+              </p>
+            </div>
+            <a href="facultes.html" class="small fw-semibold text-decoration-none text-unikin-blue">
+              Voir le détail des facultés →
+            </a>
+          </div>
+
+          <div class="p-4 rounded-4 bg-light-unikin border">
+            <div class="row g-3">
+              <div class="col-md-6 col-xl-3">
+                <div class="p-3 bg-white rounded-3 shadow-sm h-100 border-top border-3 border-primary">
+                  <div class="small fw-bold text-unikin-blue mb-2">
+                    <i class="bi bi-cpu text-unikin-gold me-1"></i> Sciences, Tech &amp; Énergie
+                  </div>
+                  <ul class="list-unstyled small text-muted mb-0 d-flex flex-column gap-1">
+                    <li>• Sciences et Technologies</li>
+                    <li>• Polytechnique</li>
+                    <li>• Pétrole, Gaz &amp; Énergies Nouvelles</li>
+                    <li>• Sciences Agronomiques &amp; Env.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="col-md-6 col-xl-3">
+                <div class="p-3 bg-white rounded-3 shadow-sm h-100 border-top border-3 border-primary">
+                  <div class="small fw-bold text-unikin-blue mb-2">
+                    <i class="bi bi-heart-pulse text-unikin-gold me-1"></i> Santé &amp; Biomédical
+                  </div>
+                  <ul class="list-unstyled small text-muted mb-0 d-flex flex-column gap-1">
+                    <li>• Médecine</li>
+                    <li>• Médecine Dentaire</li>
+                    <li>• Sciences Pharmaceutiques</li>
+                    <li>• Médecine Vétérinaire</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="col-md-6 col-xl-3">
+                <div class="p-3 bg-white rounded-3 shadow-sm h-100 border-top border-3 border-primary">
+                  <div class="small fw-bold text-unikin-blue mb-2">
+                    <i class="bi bi-bank text-unikin-gold me-1"></i> Droit, Éco &amp; Société
+                  </div>
+                  <ul class="list-unstyled small text-muted mb-0 d-flex flex-column gap-1">
+                    <li>• Droit</li>
+                    <li>• Sciences Économiques &amp; Gestion</li>
+                    <li>• Sciences Sociales, Adm. &amp; Pol.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="col-md-6 col-xl-3">
+                <div class="p-3 bg-white rounded-3 shadow-sm h-100 border-top border-3 border-primary">
+                  <div class="small fw-bold text-unikin-blue mb-2">
+                    <i class="bi bi-book text-unikin-gold me-1"></i> Lettres, Psy &amp; Éducation
+                  </div>
+                  <ul class="list-unstyled small text-muted mb-0 d-flex flex-column gap-1">
+                    <li>• Lettres et Sciences Humaines</li>
+                    <li>• Psychologie &amp; Sc. de l'Éducation</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mt-5 p-4 p-lg-5 rounded-4 bg-unikin-blue text-white d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-4">
+          <div>
+            <h2 class="h4 fw-bold mb-1">Une question sur l'accès au campus ou les facultés ?</h2>
+            <p class="text-white-75 mb-0">
+              Retrouvez les coordonnées, les horaires d'accueil et la page de contact de l'Université de Kinshasa.
+            </p>
+          </div>
+          <a href="contact.html" class="btn btn-unikin-gold rounded-pill px-4 py-2 fw-semibold">
+            Accéder à la page Contact <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer-unikin text-white pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img
+              src="assets/images/UNIKIN.png"
+              alt="Logo UNIKIN"
+              class="footer-logo"
+            />
+            <span class="fw-bold fs-5">Université de Kinshasa</span>
+          </div>
+          <p class="small text-white-75">
+            Institution publique d'enseignement supérieur et de recherche située sur le site du Mont Amba à Kinshasa, République Démocratique du Congo.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h3 class="h6 fw-bold text-uppercase text-unikin-gold mb-3">Navigation</h3>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="index.html" class="footer-link">Accueil</a></li>
+            <li><a href="presentation.html" class="footer-link">Présentation</a></li>
+            <li><a href="facultes.html" class="footer-link">Facultés &amp; Filières</a></li>
+            <li><a href="campus.html" class="footer-link">Campus &amp; Vie</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h3 class="h6 fw-bold text-uppercase text-unikin-gold mb-3">Pôles académiques</h3>
+          <ul class="list-unstyled small d-flex flex-column gap-2 text-white-75">
+            <li>Sciences et Technologies</li>
+            <li>Médecine &amp; Pharmacie</li>
+            <li>Droit, Économie &amp; Gestion</li>
+            <li>Polytechnique &amp; Agronomie</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h3 class="h6 fw-bold text-uppercase text-unikin-gold mb-3">Campus Mont Amba</h3>
+          <ul class="list-unstyled small d-flex flex-column gap-2 text-white-75">
+            <li><i class="bi bi-geo-alt-fill text-unikin-gold me-2"></i>Commune de Lemba, Kinshasa — RDC</li>
+            <li><i class="bi bi-clock-fill text-unikin-gold me-2"></i>Lun – Ven : 08h00 – 16h30</li>
+            <li><i class="bi bi-envelope-fill text-unikin-gold me-2"></i>info@unikin.ac.cd</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center pt-3 small text-white-50 gap-2">
+        <div>
+          © 2026 Université de Kinshasa (UNIKIN) .
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="bootstrap/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

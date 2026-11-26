@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facultés &amp; Filières — Université de Kinshasa</title>
+  <link rel="stylesheet" href="bootstrap/bootstrap/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="bootstrap-icons/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="bg-unikin-blue text-white">
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+          <img
+            src="assets/images/UNIKIN.png"
+            alt="Logo Université de Kinshasa"
+            class="navbar-logo"
+          />
+          <span class="brand-title">UNIVERSITÉ DE KINSHASA</span>
+        </a>
+
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuUnikin"
+          aria-controls="menuUnikin"
+          aria-expanded="false"
+          aria-label="Afficher la navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuUnikin">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="presentation.html">Présentation</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active fw-semibold" href="facultes.html">Facultés</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="campus.html">Campus</a>
+            </li>
+            <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+              <a class="btn btn-unikin-gold rounded-pill px-4 py-2 fw-semibold" href="contact.html">
+                Contactez-nous
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="container py-5">
+      <span class="text-uppercase letter-spacing-2 small fw-semibold text-unikin-gold d-block mb-2">
+        Offre académique • Système LMD
+      </span>
+      <h1 class="display-4 fw-bold mb-3">Facultés et filières de l'UNIKIN</h1>
+      <p class="lead text-white-75 mb-4" style="max-width: 760px;">
+        Découvrez les treize facultés de l'Université de Kinshasa : des disciplines scientifiques, techniques et médicales jusqu'aux sciences juridiques, économiques, sociales, humaines et de l'éducation.
+      </p>
+      <div class="d-flex flex-wrap gap-2">
+        <span class="badge rounded-pill bg-white text-unikin-blue px-3 py-2 fw-semibold">
+          <i class="bi bi-grid-3x3-gap-fill me-1 text-unikin-gold"></i> 13 Facultés
+        </span>
+        <span class="badge rounded-pill bg-white text-unikin-blue px-3 py-2 fw-semibold">
+          <i class="bi bi-mortarboard-fill me-1 text-unikin-gold"></i> Licence • Master • Doctorat
+        </span>
+        <span class="badge rounded-pill bg-white text-unikin-blue px-3 py-2 fw-semibold">
+          <i class="bi bi-geo-alt-fill me-1 text-unikin-gold"></i> Campus du Mont Amba
+        </span>
+      </div>
+    </div>
+  </header>
+  <main class="py-5 bg-light-unikin">
+    <div class="container">
+      <div class="row g-3 mb-5">
+        <div class="col-sm-6 col-lg-3">
+          <div class="p-3 bg-white rounded-3 shadow-sm border-start border-4 border-primary h-100">
+            <div class="small fw-bold text-unikin-blue">Sciences, Tech &amp; Ingénierie</div>
+            <div class="small text-muted">Sciences, Polytechnique, Pétrole &amp; Gaz, Agronomie</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="p-3 bg-white rounded-3 shadow-sm border-start border-4 border-primary h-100">
+            <div class="small fw-bold text-unikin-blue">Santé &amp; Sciences Biomédicales</div>
+            <div class="small text-muted">Médecine, Dentaire, Pharmacie, Vétérinaire</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="p-3 bg-white rounded-3 shadow-sm border-start border-4 border-primary h-100">
+            <div class="small fw-bold text-unikin-blue">Droit, Économie &amp; Société</div>
+            <div class="small text-muted">Droit, Sciences Éco &amp; Gestion, Sciences Sociales</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="p-3 bg-white rounded-3 shadow-sm border-start border-4 border-primary h-100">
+            <div class="small fw-bold text-unikin-blue">Lettres, Humain &amp; Éducation</div>
+            <div class="small text-muted">Lettres &amp; Sciences Humaines, Psychologie &amp; Éducation</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mx-auto mb-5 section-header">
+        <span class="text-uppercase small fw-bold text-unikin-blue">Catalogue facultaire officiel</span>
+        <h2 class="fw-bold mt-1">Treize facultés au cœur du savoir</h2>
+        <p class="text-muted">
+          Chaque faculté structure ses formations autour d'enseignements théoriques, d'exercices pratiques et d'un encadrement académique progressif.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+            <div class="faculte-media">
+              <img
+                src="assets/images/fac-droit.jpg"
+                alt="Faculté de Droit — Université de Kinshasa"
+                class="faculte-img"
+              />
+              <span class="faculte-num">01</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="faculte-tag mb-2">Sciences juridiques</span>
+              <h3 class="h5 fw-bold text-unikin-blue mb-2">Faculté de Droit</h3>
+              <p class="text-muted small mb-3">
+                Formation juridique approfondie couvrant l'organisation de l'État, les droits et obligations, la justice et la régulation économique et internationale.
+              </p>
+              <ul class="faculte-list small text-muted mb-4">
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Droit public &amp; administratif</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Droit privé, judiciaire &amp; des affaires</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Droit économique, social &amp; international</li>
+              </ul>
+              <div class="mt-auto pt-3 border-top small text-unikin-blue fw-semibold">
+                Carrières : magistrature, barreau, conseil, institutions
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+            <div class="faculte-media">
+              <img
+                src="assets/images/fac-lettre.jpg"
+                alt="Faculté des Lettres et Sciences Humaines — Université de Kinshasa"
+                class="faculte-img"
+              />
+              <span class="faculte-num">02</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="faculte-tag mb-2">Langues, culture &amp; communication</span>
+              <h3 class="h5 fw-bold text-unikin-blue mb-2">Faculté des Lettres et Sciences Humaines</h3>
+              <p class="text-muted small mb-3">
+                Approfondissement des langues, littératures, humanités, histoire et communication pour analyser les textes, les discours et les sociétés.
+              </p>
+              <ul class="faculte-list small text-muted mb-4">
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Lettres modernes, langues &amp; traduction</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Histoire &amp; philosophie</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Sciences de l'information &amp; communication</li>
+              </ul>
+              <div class="mt-auto pt-3 border-top small text-unikin-blue fw-semibold">
+                Carrières : médias, édition, culture, enseignement, archives
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+            <div class="faculte-media">
+              <img
+                src="assets/images/fac-mede.jpg"
+                alt="Faculté de Médecine — Université de Kinshasa"
+                class="faculte-img"
+              />
+              <span class="faculte-num">03</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="faculte-tag mb-2">Sciences médicales</span>
+              <h3 class="h5 fw-bold text-unikin-blue mb-2">Faculté de Médecine</h3>
+              <p class="text-muted small mb-3">
+                Formation médicale complète alliant sciences fondamentales, stages cliniques hospitaliers, diagnostic et santé communautaire.
+              </p>
+              <ul class="faculte-list small text-muted mb-4">
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Sciences biomédicales &amp; médecine générale</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Médecine interne, chirurgie &amp; spécialités</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Santé publique &amp; recherche clinique</li>
+              </ul>
+              <div class="mt-auto pt-3 border-top small text-unikin-blue fw-semibold">
+                Carrières : pratique clinique, hôpitaux, santé publique, recherche
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+            <div class="faculte-media">
+              <img
+                src="assets/images/fac-med-dent.jpg"
+                alt="Faculté de Médecine Dentaire — Université de Kinshasa"
+                class="faculte-img"
+              />
+              <span class="faculte-num">04</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="faculte-tag mb-2">Santé bucco-dentaire</span>
+              <h3 class="h5 fw-bold text-unikin-blue mb-2">Faculté de Médecine Dentaire</h3>
+              <p class="text-muted small mb-3">
+                Formation spécialisée dans la prévention, le diagnostic, les soins conservateurs, la chirurgie dentaire et la réhabilitation bucco-dentaire.
+              </p>
+              <ul class="faculte-list small text-muted mb-4">
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Odontologie conservatrice &amp; endodontie</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Chirurgie buccale &amp; prothèse dentaire</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Orthopédie dento-faciale &amp; prévention</li>
+              </ul>
+              <div class="mt-auto pt-3 border-top small text-unikin-blue fw-semibold">
+                Carrières : cabinet dentaire, centres hospitaliers, prévention
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+            <div class="faculte-media">
+              <img
+                src="assets/images/fac-agron.jpg"
+                alt="Faculté de Médecine Vétérinaire — Université de Kinshasa"
+                class="faculte-img"
+              />
+              <span class="faculte-num">05</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="faculte-tag mb-2">Santé animale &amp; élevage</span>
+              <h3 class="h5 fw-bold text-unikin-blue mb-2">Faculté de Médecine Vétérinaire</h3>
+              <p class="text-muted small mb-3">
+                Étude de la santé des animaux domestiques et sauvages, des productions animales, de l'hygiène vétérinaire et de la lutte contre les zoonoses.
+              </p>
+              <ul class="faculte-list small text-muted mb-4">
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Médecine &amp; chirurgie vétérinaires</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Zootechnie &amp; productions animales</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Hygiène alimentaire &amp; épidémiologie</li>
+              </ul>
+              <div class="mt-auto pt-3 border-top small text-unikin-blue fw-semibold">
+                Carrières : cliniques vétérinaires, élevage, contrôle sanitaire
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+            <div class="faculte-media">
+              <img
+                src="assets/images/fac-petg.jpg"
+                alt="Faculté de Pétrole, Gaz et Énergies Nouvelles — Université de Kinshasa"
+                class="faculte-img"
+              />
+              <span class="faculte-num">06</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="faculte-tag mb-2">Ressources &amp; transitions énergétiques</span>
+              <h3 class="h5 fw-bold text-unikin-blue mb-2">Faculté de Pétrole, Gaz et Énergies Nouvelles</h3>
+              <p class="text-muted small mb-3">
+                Formation technique et scientifique centrée sur les hydrocarbures, la gestion des réservoirs énergétiques et le développement des énergies renouvelables.
+              </p>
+              <ul class="faculte-list small text-muted mb-4">
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Géosciences pétrolières &amp; gisements</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Techniques pétrolières, gazières &amp; raffinage</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Énergies nouvelles &amp; efficacité énergétique</li>
+              </ul>
+              <div class="mt-auto pt-3 border-top small text-unikin-blue fw-semibold">
+                Carrières : secteur énergétique, ingénierie, études &amp; environnement
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+            <div class="faculte-media">
+              <img
+                src="assets/images/fac-poly.jpg"
+                alt="Faculté Polytechnique — Université de Kinshasa"
+                class="faculte-img"
+              />
+              <span class="faculte-num">07</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="faculte-tag mb-2">Sciences de l'ingénieur</span>
+              <h3 class="h5 fw-bold text-unikin-blue mb-2">Faculté Polytechnique</h3>
+              <p class="text-muted small mb-3">
+                Formation d'ingénieurs polyvalents et spécialisés dans la conception, la réalisation et la maintenance des ouvrages, machines, réseaux et procédés.
+              </p>
+              <ul class="faculte-list small text-muted mb-4">
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Génie civil, mécanique &amp; électrique</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Génie informatique &amp; télécommunications</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Génie des mines, géologie &amp; chimie industrielle</li>
+              </ul>
+              <div class="mt-auto pt-3 border-top small text-unikin-blue fw-semibold">
+                Carrières : BTP, industrie, énergie, numérique, mines
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+            <div class="faculte-media">
+              <img
+                src="assets/images/fac-psycho.jpg"
+                alt="Faculté de Psychologie et des Sciences de l'Éducation — Université de Kinshasa"
+                class="faculte-img"
+              />
+              <span class="faculte-num">08</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="faculte-tag mb-2">Comportement &amp; pédagogie</span>
+              <h3 class="h5 fw-bold text-unikin-blue mb-2">Faculté de Psychologie et des Sciences de l'Éducation</h3>
+              <p class="text-muted small mb-3">
+                Exploration des mécanismes psychologiques, du développement humain, de l'accompagnement individuel et des méthodes d'enseignement et d'apprentissage.
+              </p>
+              <ul class="faculte-list small text-muted mb-4">
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Psychologie clinique, scolaire &amp; du travail</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Sciences de l'éducation &amp; didactique</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Gestion des ressources humaines &amp; conseil</li>
+              </ul>
+              <div class="mt-auto pt-3 border-top small text-unikin-blue fw-semibold">
+                Carrières : accompagnement, RH, éducation, orientation
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+            <div class="faculte-media">
+              <img
+                src="assets/images/fac-agro.jpg"
+                alt="Faculté des Sciences Agronomiques et Environnement — Université de Kinshasa"
+                class="faculte-img"
+              />
+              <span class="faculte-num">09</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="faculte-tag mb-2">Agriculture &amp; écologie</span>
+              <h3 class="h5 fw-bold text-unikin-blue mb-2">Faculté des Sciences Agronomiques et Environnement</h3>
+              <p class="text-muted small mb-3">
+                Formation agronomique et environnementale dédiée à la production agricole durable, à la foresterie, aux sols et à la préservation des écosystèmes.
+              </p>
+              <ul class="faculte-list small text-muted mb-4">
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Agronomie générale &amp; productions végétales/animales</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Gestion des ressources naturelles &amp; foresterie</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Économie rurale &amp; sciences de l'environnement</li>
+              </ul>
+              <div class="mt-auto pt-3 border-top small text-unikin-blue fw-semibold">
+                Carrières : projets agricoles, environnement, agro-industrie
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+            <div class="faculte-media">
+              <img
+                src="assets/images/fac-eco.png"
+                alt="Faculté des Sciences Économiques et de Gestion — Université de Kinshasa"
+                class="faculte-img"
+              />
+              <span class="faculte-num">10</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="faculte-tag mb-2">Économie, finance &amp; management</span>
+              <h3 class="h5 fw-bold text-unikin-blue mb-2">Faculté des Sciences Économiques et de Gestion</h3>
+              <p class="text-muted small mb-3">
+                Analyse des mécanismes économiques, des politiques publiques, de la finance, de la comptabilité et du pilotage stratégique des organisations.
+              </p>
+              <ul class="faculte-list small text-muted mb-4">
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Économie politique, monétaire &amp; quantitative</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Sciences de gestion, finance &amp; banque</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Comptabilité, contrôle, audit &amp; entrepreneuriat</li>
+              </ul>
+              <div class="mt-auto pt-3 border-top small text-unikin-blue fw-semibold">
+                Carrières : banque, finance, audit, gestion, analyse économique
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+            <div class="faculte-media">
+              <img
+                src="assets/images/fac-pharma.jpg"
+                alt="Faculté des Sciences Pharmaceutiques — Université de Kinshasa"
+                class="faculte-img"
+              />
+              <span class="faculte-num">11</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="faculte-tag mb-2">Sciences du médicament</span>
+              <h3 class="h5 fw-bold text-unikin-blue mb-2">Faculté des Sciences Pharmaceutiques</h3>
+              <p class="text-muted small mb-3">
+                Étude approfondie des médicaments, de leur conception et formulation à leur contrôle qualité, leur dispensation et leur bon usage clinique.
+              </p>
+              <ul class="faculte-list small text-muted mb-4">
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Chimie pharmaceutique &amp; pharmacognosie</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Pharmacie galénique &amp; analyse des médicaments</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Pharmacie d'officine, hospitalière &amp; santé publique</li>
+              </ul>
+              <div class="mt-auto pt-3 border-top small text-unikin-blue fw-semibold">
+                Carrières : officine, pharmacie hospitalière, industrie, laboratoire
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+            <div class="faculte-media">
+              <img
+                src="assets/images/fac-scence-sociale.jpg"
+                alt="Faculté des Sciences Sociales, Administratives et Politiques — Université de Kinshasa"
+                class="faculte-img"
+              />
+              <span class="faculte-num">12</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="faculte-tag mb-2">Institutions, société &amp; gouvernance</span>
+              <h3 class="h5 fw-bold text-unikin-blue mb-2">Faculté des Sciences Sociales, Administratives et Politiques</h3>
+              <p class="text-muted small mb-3">
+                Compréhension des rapports sociaux, des politiques publiques, de l'administration, des organisations et des relations internationales.
+              </p>
+              <ul class="faculte-list small text-muted mb-4">
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Sociologie &amp; anthropologie</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Science politique &amp; relations internationales</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Administration publique &amp; gestion des ressources humaines</li>
+              </ul>
+              <div class="mt-auto pt-3 border-top small text-unikin-blue fw-semibold">
+                Carrières : administration, diplomatie, ONG, analyse sociale
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card card-faculte h-100 border-0 shadow-sm overflow-hidden">
+            <div class="faculte-media">
+              <img
+                src="assets/images/fac-science.jpg"
+                alt="Faculté des Sciences et Technologies — Université de Kinshasa"
+                class="faculte-img"
+              />
+              <span class="faculte-num">13</span>
+            </div>
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="faculte-tag mb-2">Mathématiques, informatique &amp; sciences</span>
+              <h3 class="h5 fw-bold text-unikin-blue mb-2">Faculté des Sciences et Technologies</h3>
+              <p class="text-muted small mb-3">
+                Formation scientifique rigoureuse en mathématiques, statistique, informatique, physique, chimie, géosciences et sciences de la vie.
+              </p>
+              <ul class="faculte-list small text-muted mb-4">
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Mathématiques, statistique &amp; informatique</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Physique, chimie &amp; sciences de la terre</li>
+                <li><i class="bi bi-check2 text-unikin-gold me-1"></i>Biologie &amp; technologies scientifiques</li>
+              </ul>
+              <div class="mt-auto pt-3 border-top small text-unikin-blue fw-semibold">
+                Carrières : data, logiciel, modélisation, recherche, labos
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="mt-5 p-4 p-lg-5 rounded-4 bg-unikin-blue text-white d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-4">
+        <div>
+          <h2 class="h4 fw-bold mb-1">Envie de découvrir le quotidien sur le campus ?</h2>
+          <p class="text-white-75 mb-0">
+            Visitez l'espace Campus et Vie estudiantine pour découvrir les auditoires, bibliothèques, laboratoires et activités des étudiants.
+          </p>
+        </div>
+        <a href="campus.html" class="btn btn-unikin-gold rounded-pill px-4 py-2 fw-semibold">
+          Aller vers Campus &amp; Vie <i class="bi bi-arrow-right ms-1"></i>
+        </a>
+      </div>
+    </div>
+  </main>
+  <footer class="footer-unikin text-white pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img
+              src="assets/images/UNIKIN.png"
+              alt="Logo UNIKIN"
+              class="footer-logo"
+            />
+            <span class="fw-bold fs-5">Université de Kinshasa</span>
+          </div>
+          <p class="small text-white-75">
+            Institution publique d'enseignement supérieur et de recherche située sur le site du Mont Amba à Kinshasa, République Démocratique du Congo.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h3 class="h6 fw-bold text-uppercase text-unikin-gold mb-3">Navigation</h3>
+          <ul class="list-unstyled small d-flex flex-column gap-2">
+            <li><a href="index.html" class="footer-link">Accueil</a></li>
+            <li><a href="presentation.html" class="footer-link">Présentation</a></li>
+            <li><a href="facultes.html" class="footer-link">Facultés &amp; Filières</a></li>
+            <li><a href="campus.html" class="footer-link">Campus &amp; Vie</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h3 class="h6 fw-bold text-uppercase text-unikin-gold mb-3">Pôles académiques</h3>
+          <ul class="list-unstyled small d-flex flex-column gap-2 text-white-75">
+            <li>Sciences et Technologies</li>
+            <li>Médecine &amp; Pharmacie</li>
+            <li>Droit, Économie &amp; Gestion</li>
+            <li>Polytechnique &amp; Agronomie</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h3 class="h6 fw-bold text-uppercase text-unikin-gold mb-3">Campus Mont Amba</h3>
+          <ul class="list-unstyled small d-flex flex-column gap-2 text-white-75">
+            <li><i class="bi bi-geo-alt-fill text-unikin-gold me-2"></i>Commune de Lemba, Kinshasa — RDC</li>
+            <li><i class="bi bi-clock-fill text-unikin-gold me-2"></i>Lun – Ven : 08h00 – 16h30</li>
+            <li><i class="bi bi-envelope-fill text-unikin-gold me-2"></i>info@unikin.ac.cd</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center pt-3 small text-white-50 gap-2">
+        <div>
+          © 2026 Université de Kinshasa (UNIKIN) .
+        </div>
+        
+      </div>
+    </div>
+  </footer>
+  <script src="bootstrap/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
